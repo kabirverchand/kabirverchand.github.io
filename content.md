@@ -18,7 +18,7 @@ I am broadly interested in problems at the intersection of optimization, statist
 
 ## Selected Publications
 
-- Verchand, K.A., Pensia, A., Haque, S., Kuditipudi, R. (2026+), [High-dimensional estimation with missing data: Statistical and computational limits](https://arxiv.org/abs/2603.16712), *Major revision at Annals of Statistics*.
+- Pensia, A., Gupta, D., Verchand, K.A., Sharan, V., Vedantam, A. (2026), [Memory-sample tradeoffs in high-dimensional statistics](https://arxiv.org/abs/2612.42591), *preprint*.
 
 - Lou, M., Verchand, K.A., Fridovich-Keil, S., Pananjady, A. (2026), [Accurate, provable and fast polychromatic tomographic reconstruction: A variational inequality approach](https://arxiv.org/abs/2503.19925), *SIAM Journal on Imaging Sciences (SIIMS)*.
 
@@ -33,13 +33,15 @@ I am broadly interested in problems at the intersection of optimization, statist
 
 #### Preprints and in submission
 
+- Pensia, A., Gupta, D., Verchand, K.A., Sharan, V., Vedantam, A. (2026), [Memory-sample tradeoffs in high-dimensional statistics](https://arxiv.org/abs/2612.42591), *preprint*.
+
 - Choudhury, J.R., Verchand, K.A., Samworth, R.J., Pananjady, A. (2026), [Assumption-lean logistic regression with missing covariates](https://arxiv.org/abs/2610.07292), *preprint*.
 
 - Ma, T., Verchand, K.A., Gao, C., Samworth, R.J. (2026), [Adaptive confidence intervals with missing data](https://arxiv.org/abs/2609.28336), *preprint*.
 
 - Verchand, K.A., Pensia, A., Haque, S., Kuditipudi, R. (2026), [High-dimensional estimation with missing data: Statistical and computational limits](https://arxiv.org/abs/2603.16712), *Major revision at Annals of Statistics*.
 
-- Celentano, M., Cheng, C., Pananjady, A., and Verchand, K.A. (2025), [State evolution beyond first-order methods I: Rigorous predictions and finite-sample guarantees](https://www.arxiv.org/abs/2507.19611),*Under revision at Communications on Pure and Applied Mathematics (CPAM)*.
+- Celentano, M., Cheng, C., Pananjady, A., and Verchand, K.A. (2025), [State evolution beyond first-order methods I: Rigorous predictions and finite-sample guarantees](https://www.arxiv.org/abs/2507.19611),*Under revision at Courant Journal on Pure and Applied Mathematics (CPAM)*.
 
 - Chandrasekher, K.A., El Alaoui, A., and Montanari, A. (2020), [Imputation for High-Dimensional Linear Regression](https://arxiv.org/abs/2001.09180), *preprint*.
 
